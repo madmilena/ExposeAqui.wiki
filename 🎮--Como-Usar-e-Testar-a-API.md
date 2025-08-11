@@ -1,6 +1,6 @@
 # 🎮 Como Usar e Testar a API
 
-A API do **ExposedAqui** foi construída com o framework FastAPI, que gera automaticamente uma documentação interativa fantástica. Esta é a maneira mais fácil de testar, mas você também pode usar ferramentas como Insomnia, Postman ou o bom e velho `curl`.
+A API do **ExposeAqui** foi construída com o framework FastAPI, que gera automaticamente uma documentação interativa fantástica. Esta é a maneira mais fácil de testar, mas você também pode usar ferramentas como Insomnia, Postman ou o bom e velho `curl`.
 
 A aplicação precisa estar a rodar (localmente ou em Docker) para que os exemplos abaixo funcionem.
 
