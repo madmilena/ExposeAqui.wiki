@@ -10,7 +10,7 @@ A ideia era simples, mas poderosa: criar uma API que pudesse fornecer um dossiê
 
 A nossa primeira versão foi um scraper em Java com **Playwright**. Parecia a escolha óbvia: simular um navegador real. Funcionou, mas era um monstro. Uma única consulta demorava em média **16 longos segundos**. Era pesado, consumia uma quantidade absurda de recursos e, pior de tudo, era frágil. Após algumas buscas, o site "sacava-nos" e bloqueava-nos. Para uma aplicação que sonhava com escala, era um beco sem saída.
 
-### O Mapa do Tesouro: As APIs do Reclame Aqui 🗺️
+### ReclameAPI: As APIs do Reclame Aqui 🗺️
 
 Antes de abandonarmos o Playwright, usámo-lo para uma última missão: espionagem. Foi aqui que a nossa verdadeira investigação começou. Usando as **Ferramentas de Desenvolvedor (F12)** do navegador, agimos como detetives. Com o separador **"Rede" (Network)** aberto, navegámos pelo site como um usuário comum. Cada clique, cada busca, cada carregamento de página revelava as chamadas de API que o site usava para buscar os seus próprios dados. Foi como ligar uma luz negra sobre um mapa invisível. Mapeámos os nossos alvos e as regras de negócio por trás deles.
 
