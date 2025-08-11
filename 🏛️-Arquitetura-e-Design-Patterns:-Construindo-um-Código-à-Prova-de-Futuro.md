@@ -1,4 +1,4 @@
-s# 🏛️ Arquitetura e Design Patterns: Construindo um Código à Prova de Futuro
+# 🏛️ Arquitetura e Design Patterns: Construindo um Código à Prova de Futuro
 
 Desde o início, o objetivo era construir mais do que um simples script. A meta era criar uma aplicação robusta, manutenível e pronta para evoluir. Para isso, baseámo-nos nos princípios de design de software **SOLID** e no **Strategy Pattern**.
 
