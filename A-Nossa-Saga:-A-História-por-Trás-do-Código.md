@@ -8,11 +8,11 @@ A ideia era simples, mas poderosa: criar uma API que pudesse fornecer um dossiê
 
 ### O Pesadelo Inicial: O Monstrinho da Tasmânia em Java 🐌
 
-A nossa primeira versão foi um scraper em Java com **Playwright**. Parecia a escolha óbvia: simular um navegador real. Funcionou, mas era um monstro. Uma única consulta demorava em média **16 longos segundos**. Era pesado, consumia uma quantidade absurda de recursos e, pior de tudo, era frágil. Após algumas buscas, o site "sacava-nos" e bloqueava-nos. Para uma aplicação que sonhava com escala, era um beco sem saída.
+A nossa primeira versão foi um scraper em Java com **Playwright**. Parecia a escolha óbvia: simular um navegador real. Funcionou, mas era um monstro. Uma única consulta demorava em média **16 longos segundos**. Era pesado, consumia uma quantidade absurda de recursos e, pior de tudo, era frágil. Após algumas buscas, o site descobria o bot e nos bloqueava. Para uma aplicação que sonhava com escala, era um beco sem saída.
 
-### ReclameAPI: As APIs do Reclame Aqui 🗺️
+### Reclame_API_: As APIs do Reclame Aqui 🗺️
 
-Antes de abandonarmos o Playwright, usámo-lo para uma última missão: espionagem. Foi aqui que a nossa verdadeira investigação começou. Usando as **Ferramentas de Desenvolvedor (F12)** do navegador, agimos como detetives. Com o separador **"Rede" (Network)** aberto, navegámos pelo site como um usuário comum. Cada clique, cada busca, cada carregamento de página revelava as chamadas de API que o site usava para buscar os seus próprios dados. Foi como ligar uma luz negra sobre um mapa invisível. Mapeámos os nossos alvos e as regras de negócio por trás deles.
+Antes de abandonarmos o Playwright, usamos uma última vez para a missão: espionagem. Foi aqui que a nossa verdadeira investigação começou. Usando as **Ferramentas de Desenvolvedor (F12)** do navegador, agimos como detetives. Com o separador **"Rede" (Network)** aberto, navegamos pelo site como um usuário comum. Cada clique, cada busca, cada carregamento de página revelava as chamadas de API que o site usava para buscar os seus próprios dados. Foi como ligar uma luz negra sobre um mapa invisível. Mapeamos os nossos alvos e as regras de negócio por trás deles.
 
 ### A Epifania: A Entrevista de Emprego 🕵️‍♀️
 
