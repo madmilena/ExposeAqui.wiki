@@ -30,4 +30,4 @@ Esta epifania mudou tudo. Deixámos de pensar como programadores a tentar "forç
 
 Estudámos um "candidato qualificado" (um navegador real) e descobrimos os seus segredos. O Cloudflare não olhava só o nosso "currículo" (`User-Agent`). Ele analisava o nosso "aperto de mão" (a assinatura TLS/JA3 da conexão), a nossa "vestimenta" (a consistência de dezenas de cabeçalhos) e, finalmente, aplicava uma "prova" (o desafio JavaScript).
 
-Armados com este conhecimento, construímos o nosso "candidato perfeito" em Python. Um sósia que sabia dar o aperto de mão certo, vestir-se de forma impecável e responder à prova de forma convincente. O resultado? Uma consulta que demorava **16 segundos**, agora é executada em **menos de 2 segundos**. Um salto quântico não só em performance, mas em inteligência.v
+Armados com este conhecimento, construímos o nosso "candidato perfeito" em Python. Um sósia que sabia dar o aperto de mão certo, vestir-se de forma impecável e responder à prova de forma convincente. O resultado? Uma consulta que demorava **16 segundos**, agora é executada em **menos de 2 segundos**. Um salto quântico não só em performance, mas em inteligência.
