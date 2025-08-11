@@ -10,7 +10,7 @@ Navegue pelas páginas abaixo para descobrir cada detalhe da nossa aventura. Bom
 
 ### 🗺️ Índice de Navegação
 
-* **[📖 A Nossa Saga: A História por Trás do Código](https://github.com/madmilena/ExposeAqui/wiki/A-Nossa-Saga:-A-Hist%C3%B3ria-por-Tr%C3%A1s-do-C%C3%B3digo)**
+* **[📖 A Nossa Saga: A História por Trás do Código](https://github.com/madmilena/ExposeAqui/wiki/%F0%9F%93%96--A-Nossa-Saga:-A-Hist%C3%B3ria-por-Tr%C3%A1s-do-C%C3%B3digo)**
     * *Mergulhe na narrativa completa do projeto, desde a ideia inicial, passando pelos desafios com o "monstrinho da Tasmânia" em Java, até a nossa epifania da "entrevista de emprego" com o Cloudflare.*
 
 * **[🏛️ Arquitetura e Design Patterns](https://github.com/madmilena/ExposeAqui/wiki/%F0%9F%8F%9B%EF%B8%8F-Arquitetura-e-Design-Patterns:-Construindo-um-C%C3%B3digo-%C3%A0-Prova-de-Futuro)**
